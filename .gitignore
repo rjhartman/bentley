@@ -1,0 +1,5 @@
+start.sh
+*.db
+.env
+
+/generated/prisma

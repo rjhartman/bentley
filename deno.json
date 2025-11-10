@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@prisma/adapter-better-sqlite3": "npm:@prisma/adapter-better-sqlite3@^6.19.0",
+    "@prisma/client": "npm:@prisma/client@^6.19.0",
+    "discord.js": "npm:discord.js@^14.24.2",
+    "dotenv": "npm:dotenv@^17.2.3",
+    "prisma": "npm:prisma@^6.19.0"
+  }
+}
